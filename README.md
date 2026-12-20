@@ -35,7 +35,8 @@
 
  <!--
  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-
+ -->
  
 ![snake gif](https://github.com/n1tik91/n1tik91/blob/output/github-contribution-grid-snake-dark.svg)
+
 <!-- [![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)](https://github.com/piyushsuthar/github-readme-quotes)  -->

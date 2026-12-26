@@ -9,7 +9,7 @@
       <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=23&pause=120&color=FFB400&width=435&lines=Currently+exploring." alt="Typing SVG" /><br>
       <p>Connect with me:</p>
       <a href="#"><img src="https://img.icons8.com/color/48/facebook.png" alt="Facebook"></a>
-      <a href="https://www.youtube.com/@n1tikkk106"><img src="https://img.icons8.com/color/48/youtube-play.png" alt="YouTube"></a>
+      <a href="https://www.youtube.com/@N1tik007"><img src="https://img.icons8.com/color/48/youtube-play.png" alt="YouTube"></a>
       <a href="#"><img src="https://img.icons8.com/color/48/discord-logo.png" alt="Discord"></a>
     </td>
     <td style="border: 1px;">
